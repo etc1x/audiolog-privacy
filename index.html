@@ -15,7 +15,7 @@
 </head>
 <body>
 <h1>Audiolog privacy policy</h1>
-<p class="muted">Applies to the Audiolog audiobook player for Android (app ID com.audiobooklog.app). Last updated 7 November 2026.</p>
+<p class="muted">Applies to the Audiolog audiobook player for Android (app ID com.audiobooklog.app). Last updated 27 December 2026.</p>
 
 <h2>In short</h2>
 <p>Audiolog does not collect, sell or share your personal data. It has no account, no ads, and no analytics or trackers of its own. Your audiobooks, listening history, stats, bookmarks and settings stay on your phone. The only exception is anonymous diagnostics sent by Google's Cast library in the Google Play version (see Chromecast below).</p>
@@ -34,6 +34,12 @@
   <li><strong>Finding a cover or ISBN</strong> (Book info, Find a cover, and Find ISBN online in Edit book details): the search words, usually the book's title and author, are sent to Audible's public audiobook catalogue, Apple's public iTunes Search service (Apple Books) and <a href="https://openlibrary.org">Open Library</a> (Internet Archive), which return matching covers or ISBNs. No other information is sent, and nothing is sent unless you tap one of these. Their own privacy policies apply to those requests.</li>
   <li><strong>Links you open</strong>, such as Goodreads, StoryGraph or a web image search, open in your browser or in that app, and that service's privacy policy applies.</li>
   <li><strong>Chromecast</strong> (Google Play version only): when you cast, Audiolog uses Google's Cast library and streams the current book to your Chromecast over your own Wi-Fi network, only while casting. Google's Cast library also sends Google anonymous information about how casting is used and performs (such as device discovery and session events), with no identifiers that can be traced back to you, to improve casting. See <a href="https://developers.google.com/cast/docs/android_sender/data_disclosure">Google's description</a>. This is not in the version of Audiolog without Chromecast.</li>
+  <li><strong>Network folders</strong> (only if you add a computer in Settings &gt; Library folders &gt; Get &amp; transfer books): Audiolog connects over your own Wi-Fi to the computers you add there (a Mac, Windows PC or NAS) to list, download and play the audiobooks in their shared folders. It looks for computers on your Wi-Fi only while that screen is open. The sign-in you give is kept encrypted on your phone, is only sent to that computer, and is left out of backups. Nothing goes to the internet or to us.</li>
+  <li><strong>Wi-Fi transfer</strong> (only while you turn on Wi-Fi transfer): Audiolog runs a temporary upload page strictly on your local Wi-Fi network so you can drag and drop audiobook folders from a computer browser into your library folder. You can protect it with a one-time 4-digit PIN, and it stops as soon as you turn it off. Nothing goes to the internet or to us.</li>
+  <li><strong>Dropbox</strong> (only if you open Dropbox and sign in or paste a shared link): if you sign in to your Dropbox account, Audiolog requests read-only access (<code>files.metadata.read</code>, <code>files.content.read</code> and <code>account_info.read</code>) using OAuth 2 PKCE so it can list your folders and download the audiobooks you pick; it can never modify or delete files in Dropbox. Your Dropbox token is encrypted on your phone using Android Keystore, excluded from backups, and sent only to Dropbox. If you paste a shared Dropbox link without signing in, Audiolog downloads directly from Dropbox. Dropbox's own privacy policy applies to those requests; nothing is sent to us.</li>
+  <li><strong>Google Drive</strong> (only if you paste a shared Google Drive folder link): Audiolog lists and downloads audio files from the public shared folder link you provide directly from Google Drive. No sign-in is required and nothing is sent to us.</li>
+  <li><strong>Audiobookshelf</strong> (only if you connect a server in Settings &gt; Library folders &gt; Get &amp; transfer books): Audiolog connects directly to the Audiobookshelf server you configure to list libraries, stream or download audiobooks, fetch covers, and sync your listening progress. Your sign-in token is encrypted on your phone, sent only to your own server, and excluded from backups. Nothing is sent to us.</li>
+  <li><strong>Free audiobooks</strong> (only when you open Free audiobooks): Audiolog fetches public-domain audiobook listings and downloads MP3 chapters directly from <a href="https://librivox.org">LibriVox.org</a> and the <a href="https://archive.org">Internet Archive</a>.</li>
   <li><strong>Purchases and tips</strong> (Google Play version): payments are handled entirely by Google Play. Audiolog never sees your payment details; it only learns whether Pro was bought.</li>
 </ul>
 
@@ -45,6 +51,8 @@
   <li><strong>Notifications</strong>: to show the playback controls while a book is playing.</li>
   <li><strong>Background playback</strong> (foreground service and keeping the phone awake): so a book keeps playing with the screen off.</li>
   <li><strong>Internet</strong>: only for the features listed above.</li>
+  <li><strong>Downloads in the background</strong> (a data sync foreground service): so a download from a network folder you started keeps going, with a notification and a Stop button, when you leave Audiolog.</li>
+  <li><strong>Google Play billing</strong> (Google Play version): lets Google Play handle the Audiolog Pro purchase.</li>
   <li><strong>Music and audio</strong> (optional, asked only when you tap Find audiobooks on this phone in Settings): lets Audiolog list the audio files on your phone to find audiobooks outside your library folders (for example in Downloads). The list is used on your phone only; the books you tick are moved into your Audiobooks folder. Nothing is sent anywhere, and you can take the permission back in Android's settings.</li>
   <li>Access to your audiobook folders is granted by you through Android's folder picker and can be removed at any time in Settings.</li>
 </ul>
